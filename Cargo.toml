@@ -1,0 +1,12 @@
+[package]
+name = "sheaf-laplacian-learn"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Learnable cellular-sheaf Laplacians with identity-sheaf ablation built in"
+repository = "https://github.com/SuperInstance/sheaf-laplacian-learn"
+keywords = ["mathematics", "certificates"]
+categories = ["science", "mathematics"]
+
+[dependencies]
